@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/bookstore_db?serverTimezone=Asia/Kolkata
+db.username=bookstore_user
+db.password=Ananda@123
